@@ -1,2 +1,9 @@
-print("welcome to the library management system")
-print("what book do you want to borrow?")
+print("Library Management System")
+
+username = input("Enter username: ")
+password = input("Enter password: ")
+
+if username == "admin" and password == "1234":
+    print("Login successful")
+else:
+    print("Invalid login")
